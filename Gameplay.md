@@ -13,6 +13,7 @@ Staying Afloat
 
 Movement
 - downward movement is faster than upwards movement
+- moving upwards leaves your balloons exposed.
 
 Attacking
 - if 2 players each attack each other at (almost) the same time, they both deflect each other, forcing both players in opposite directions
