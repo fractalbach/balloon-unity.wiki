@@ -1,4 +1,10 @@
 
+This is a high-level list of gameplay effects, Some are very specific (3 ballons per person).  Some are more general (moving upwards leaves your balloons exposed).
+
+The general effects describe what the experience should be like. Implementation of the gameplay should ideally produce these experience. The list should be refined and then act as a guide for development
+
+
+# list of gameplay effects
 
 Staying Afloat
 - each player gets 3 balloons
